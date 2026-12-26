@@ -1,0 +1,61 @@
+
+DATA CLEANING PROJECT REPORT
+Online Retail Dataset
+
+1. DATASET INFORMATION
+Original Records: 541909
+Original Columns: 8
+Cleaned Records: 536641
+Cleaned Columns: 8
+
+2. DUPLICATE HANDLING
+Duplicates Before: 5268
+Duplicates After: 0
+Duplicates Removed: 5268
+
+3. MISSING VALUE HANDLING
+Missing Values Before: 136534
+Missing Values After: 135037
+Missing Descriptions: Replaced with Unknown.
+Missing Customer IDs: Preserved to avoid losing useful records.
+
+4. COLUMN STANDARDIZATION
+Column names converted to lowercase.
+Special characters removed.
+Column names standardized without spaces.
+
+5. DATA TYPE CONVERSION
+InvoiceNo: String
+StockCode: String
+Description: String
+Quantity: Nullable Integer
+InvoiceDate: Datetime
+UnitPrice: Float
+CustomerID: Nullable Integer
+Country: String
+
+6. OUTLIER ANALYSIS
+Method: Interquartile Range (IQR)
+
+Quantity Outliers: 58,501
+UnitPrice Outliers: 39,450
+
+Negative Quantity Records: 10587
+Negative UnitPrice Records: 2
+
+Outliers were identified but not automatically removed.
+Negative values were preserved for further investigation.
+
+7. FINAL CLEANING DECISIONS
+- Exact duplicate records removed.
+- Missing descriptions replaced with Unknown.
+- Missing Customer IDs retained.
+- Column names standardized.
+- Data types converted.
+- Outliers identified and retained.
+
+8. OUTPUT
+Cleaned dataset: Online_Retail_Cleaned.csv
+Quality metrics: Data_Quality_Metrics.csv
+
+DATA CLEANING COMPLETED SUCCESSFULLY.

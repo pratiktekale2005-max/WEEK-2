@@ -1,0 +1,5 @@
+Metric,Before Cleaning,After Cleaning
+Total Records,541909,536641
+Total Columns,8,8
+Duplicate Records,5268,0
+Missing Values,136534,135037
